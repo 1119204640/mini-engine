@@ -5,9 +5,9 @@
 - **当前里程碑**：M1 —— 黑窗与心跳
 - **技术栈与 SDK**：C# + `.NET 8.0`（`net8.0`）+ Silk.NET（`Silk.NET.Windowing`、`Silk.NET.OpenGL`、`Silk.NET.Input`）+ OpenGL 3.3 Core Profile
 - **目标平台**：Windows 与 macOS（含 Apple Silicon）双端 Git 接力开发
-- **运行状态**：M1 工程骨架、跨平台 OpenGL 3.3 Core 窗口胶水代码与 `FixedTimestepLoop` 骨架已完成，`dotnet build src/MiniEngine` 验证通过（0 Error / 0 Warning）；核心固定步长循环待手写
+- **运行状态**：`FixedTimestepLoop.cs` 核心逻辑已手写完成并通过架构复盘，[Program.cs](src/MiniEngine/Program.cs) 已接入每秒心跳统计日志，`dotnet build src/MiniEngine` 编译通过（0 Error / 0 Warning）；待运行实测验证
 - **未解决卡点**：无
-- **下次上机第一步**：运行 `dotnet run --project src/MiniEngine` 验证深灰蓝色窗口及 `Escape` 关闭，随后完成 `FixedTimestepLoop.cs` 的固定步长主循环与 `deltaTime` 限幅手写实现
+- **下次上机第一步**：在 macOS 上 `git pull` 后运行 `dotnet run --project src/MiniEngine`，验证 OpenGL 3.3 Core 窗口与 Retina 视口正常，完成 VSync 开关变频与断点熔断（`MaxFixed/Frame` 锁在 15~16）两组心跳实测，确认通过后正式结项 M1 并开启 M2
 
 ---
 
@@ -16,7 +16,7 @@
 - [ ] **M1：黑窗与心跳**
   - [x] 跨平台仓库配置与 `.NET 8.0` 控制台工程搭建
   - [x] OpenGL 3.3 Core + ForwardCompatible 窗口与输入胶水代码（含 `FramebufferSize` 视口适配）
-  - [ ] 手写固定步长主循环（Fixed Timestep / Accumulator）与 `deltaTime` 限幅
+  - [ ] 手写固定步长主循环（Fixed Timestep / Accumulator）与 `deltaTime` 限幅（代码已完成并复盘通过，待运行实测验收）
 - [ ] **M2：第一个可控图形**
   - [ ] VBO / VAO / EBO 顶点数据上传与绘制
   - [ ] 最简 Shader 编译与错误日志系统
