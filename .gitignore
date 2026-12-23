@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE & Editor directories
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET build outputs & packages (do NOT ignore *.obj to avoid matching 3D Wavefront OBJ models)
+bin/
+obj/
+*.nupkg
+*.snupkg
+TestResults/
+
+# Graphics debugging (RenderDoc)
+*.rdc
+*.cap
+
+# Local logs & environment files
+*.log
+.env
+.env.*
+!.env.example

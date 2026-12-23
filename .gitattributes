@@ -1,0 +1,54 @@
+# Default behavior: normalize text files to LF
+* text=auto eol=lf
+
+# Source code, shaders, project & config files: force LF
+*.cs     text eol=lf
+*.csproj text eol=lf
+*.sln    text eol=lf
+*.glsl   text eol=lf
+*.vert   text eol=lf
+*.frag   text eol=lf
+*.json   text eol=lf
+*.md     text eol=lf
+*.sh     text eol=lf
+
+# Windows scripts: keep CRLF
+*.bat    text eol=crlf
+*.ps1    text eol=crlf
+
+# Binary assets: images
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.bmp    binary
+*.tga    binary
+*.gif    binary
+*.webp   binary
+*.ico    binary
+*.hdr    binary
+
+# Binary assets: audio
+*.wav    binary
+*.ogg    binary
+*.mp3    binary
+*.flac   binary
+
+# Binary assets: fonts
+*.ttf    binary
+*.otf    binary
+*.woff   binary
+*.woff2  binary
+
+# Binary assets: 3D models
+*.obj    binary
+*.fbx    binary
+*.gltf   binary
+*.glb    binary
+*.dae    binary
+*.stl    binary
+
+# Native libraries & executables
+*.dll    binary
+*.dylib  binary
+*.so     binary
+*.exe    binary
